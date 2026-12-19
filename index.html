@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pawlik Studio — Game Kits</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --dim:#8b949e; --green:#3fb950; --blue:#58a6ff; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font-family:system-ui,Segoe UI,sans-serif; padding:32px 20px; max-width:760px; margin:0 auto; }
+  h1 { font-size:24px; margin-bottom:6px; }
+  .sub { color:var(--dim); margin-bottom:24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:16px; }
+  .price { font-size:20px; font-weight:700; color:var(--green); }
+  .desc { color:var(--dim); font-size:14px; margin:8px 0 14px; line-height:1.5; }
+  button { background:var(--blue); color:#fff; border:none; border-radius:8px; padding:10px 16px; font-size:14px; font-weight:600; cursor:pointer; }
+  button.ghost { background:transparent; border:1px solid var(--line); color:var(--text); }
+  .addr { font-family:monospace; font-size:12px; word-break:break-all; background:#0d1117; border:1px solid var(--line); border-radius:8px; padding:10px; margin:10px 0; display:none; }
+  .howto { font-size:13px; color:var(--dim); line-height:1.6; margin-top:18px; }
+  .howto b { color:var(--text); }
+</style>
+</head>
+<body>
+<h1>Pawlik Studio — Game Kits</h1>
+<div class="sub">Complete HTML5 game source code. Pay in LTC or USDC — straight to my wallet. No account, no fees, instant delivery.</div>
+
+<div class="card">
+  <div class="price">Neon Void — Complete HTML5 Arcade Game $5</div>
+  <div class="desc">Neon dodge-and-collect arcade game. Canvas-based, zero dependencies, fully commented source. Playable demo live on itch.io (pawlikstudio.itch.io/neon-void). Includes source code, README, and license for your own projects.</div>
+  <button onclick="showAddr('neon')">Buy with LTC / USDC — $5</button>
+  <button class="ghost" onclick="mailto('Neon Void — Complete HTML5 Arcade Game', 5)">Order by email</button>
+  <div class="addr" id="addr-neon">
+    LTC: ltc1vvpg28vtuffgw5swac25fs9d6pa4qe6u6medda<br>
+    USDC (Base/EVM): 0xC85521a90659C3533495B76025d8E1A53546967a<br>
+    Amount: 0.045 LTC or 5 USDC → then email the tx hash or just say you paid.
+  </div>
+</div>
+
+<div class="card">
+  <div class="price">Emberfall Online — MMORPG Starter Kit $19</div>
+  <div class="desc">Multiplayer MMORPG starter kit: auth, characters, world, combat loop. Node.js + WebSockets. Ready to extend into your own game. Great for learning or launching a project fast.</div>
+  <button onclick="showAddr('ember')">Buy with LTC / USDC — $19</button>
+  <button class="ghost" onclick="mailto('Emberfall Online — MMORPG Starter Kit', 19)">Order by email</button>
+  <div class="addr" id="addr-ember">
+    LTC: ltc1vvpg28vtuffgw5swac25fs9d6pa4qe6u6medda<br>
+    USDC (Base/EVM): 0xC85521a90659C3533495B76025d8E1A53546967a<br>
+    Amount: 0.171 LTC or 19 USDC → then email the tx hash or just say you paid.
+  </div>
+</div>
+
+<div class="howto">
+  <b>How it works:</b> click Buy → send the exact amount to the address shown (LTC or USDC) → email leopawlik03@gmail.com with the tx hash (or just "I paid for X") → I send the zip the same day. Payments are confirmed on-chain; no account needed on either side.
+</div>
+
+<script>
+function showAddr(id) {
+  const el = document.getElementById('addr-' + id);
+  el.style.display = el.style.display === 'block' ? 'none' : 'block';
+}
+function mailto(name, usd) {
+  const subject = encodeURIComponent('Order: ' + name);
+  const body = encodeURIComponent('Hi! I want to buy "' + name + '" ($' + usd + '). I will pay in LTC or USDC. My email: ');
+  location.href = 'mailto:leopawlik03@gmail.com?subject=' + subject + '&body=' + body;
+}
+</script>
+</body>
+</html>
