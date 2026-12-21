@@ -11,3 +11,6 @@ Built with plain HTML5 canvas + JavaScript, no dependencies. Open-source kits av
 ## Changelog
 - 2026-12-21: README expanded, studio info + game links added.
 - 2026-12-19: Storefront published (GitHub Pages).
+## License
+
+Released under the MIT License — see LICENSE.
