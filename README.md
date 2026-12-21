@@ -14,3 +14,4 @@ Built with plain HTML5 canvas + JavaScript, no dependencies. Open-source kits av
 ## License
 
 Released under the MIT License — see LICENSE.
+- 2026-12-21: Added MIT LICENSE and .gitignore; refreshed repo.
